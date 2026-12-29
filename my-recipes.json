@@ -1,10 +1,28 @@
 {
  "app": "amma-recipes",
  "version": "1.1.0",
- "savedAt": "2026-11-24T16:27:07.309Z",
+ "savedAt": "2026-12-29T05:29:07.127Z",
  "data": {
   "v": 2,
-  "recipes": {},
+  "recipes": {
+   "moge-ambashe": {
+    "title": "Moge Ambashe (Mangalore Cucumber)",
+    "cat": "curry",
+    "sub": "Ambat",
+    "by": "Amma",
+    "parts": [
+     {
+      "ing": "Mangalore cucumber, chopped\nGrated coconut, turmeric, red chilli powder, chopped onion\nTeppal (taimphal)\nSalt, Vattambe sol, jaggery",
+      "steps": "Cook the chopped Mangalore cucumber pieces and keep aside.\nGrind the coconut, turmeric, red chilli powder and chopped onion. Add the Teppal at the end of grinding.\nAdd this masala, salt, Vattambe sol and jaggery to the cucumber and boil.\nWhen almost done, add chopped onion and boil a little more."
+     }
+    ],
+    "tips": "For Pink Bhajji Ambashe, don't add Teppal – add garlic instead. Tastes good if added raw papaya which is at the edge of ripening. \nEverything else is the same.",
+    "id": "moge-ambashe",
+    "date": "2022-06-14",
+    "updated": "2026-12-29T05:29:04.507Z",
+    "edited": true
+   }
+  },
   "deleted": {
    "uppittu-mwuw8vh1": "2026-11-24T16:27:04.882Z"
   },
@@ -60,6 +78,6 @@
   },
   "deletedLinks": {},
   "favs": {},
-  "updatedAt": "2026-11-24T16:27:04.882Z"
+  "updatedAt": "2026-12-29T05:29:04.507Z"
  }
 }
