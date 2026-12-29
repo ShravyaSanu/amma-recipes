@@ -1,7 +1,7 @@
 {
  "app": "amma-recipes",
  "version": "1.1.0",
- "savedAt": "2026-12-29T05:29:07.127Z",
+ "savedAt": "2026-12-29T05:31:00.794Z",
  "data": {
   "v": 2,
   "recipes": {
@@ -16,10 +16,10 @@
       "steps": "Cook the chopped Mangalore cucumber pieces and keep aside.\nGrind the coconut, turmeric, red chilli powder and chopped onion. Add the Teppal at the end of grinding.\nAdd this masala, salt, Vattambe sol and jaggery to the cucumber and boil.\nWhen almost done, add chopped onion and boil a little more."
      }
     ],
-    "tips": "For Pink Bhajji Ambashe, don't add Teppal – add garlic instead. Tastes good if added raw papaya which is at the edge of ripening. \nEverything else is the same.",
+    "tips": "For Pink Bhajji Ambashe, don't add Teppal – add garlic instead. Tastes good if added raw papaya which is at the edge of ripening. \nEverything else is the same.\n\nGarlic only for leafy green \nTeppal for moge, enti stems\n\nAdd liquid jaggery for taste enhancement. \n\nVatambe sol only for all",
     "id": "moge-ambashe",
     "date": "2022-06-14",
-    "updated": "2026-12-29T05:29:04.507Z",
+    "updated": "2026-12-29T05:30:58.125Z",
     "edited": true
    }
   },
@@ -78,6 +78,6 @@
   },
   "deletedLinks": {},
   "favs": {},
-  "updatedAt": "2026-12-29T05:29:04.507Z"
+  "updatedAt": "2026-12-29T05:30:58.125Z"
  }
 }
