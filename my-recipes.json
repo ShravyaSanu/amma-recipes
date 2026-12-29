@@ -1,7 +1,7 @@
 {
  "app": "amma-recipes",
  "version": "1.1.0",
- "savedAt": "2026-12-29T05:35:28.566Z",
+ "savedAt": "2026-12-29T05:35:43.108Z",
  "data": {
   "v": 2,
   "recipes": {
@@ -40,7 +40,7 @@
     ],
     "id": "batate-sol",
     "date": "2025-06-19",
-    "updated": "2026-12-29T05:35:26.018Z",
+    "updated": "2026-12-29T05:35:40.831Z",
     "edited": true
    }
   },
@@ -99,6 +99,6 @@
   },
   "deletedLinks": {},
   "favs": {},
-  "updatedAt": "2026-12-29T05:35:26.018Z"
+  "updatedAt": "2026-12-29T05:35:40.831Z"
  }
 }
